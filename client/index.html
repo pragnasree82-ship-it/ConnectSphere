@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ConnectSphere</title>
+
+<link rel="stylesheet" href="css/home.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Navigation -->
+
+<nav>
+
+    <div class="logo">
+
+        🌐 ConnectSphere
+
+    </div>
+
+    <div class="search-box">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <input
+        type="text"
+        placeholder="Search users...">
+
+    </div>
+
+    <div class="nav-icons">
+
+        <i class="fa-regular fa-bell"></i>
+
+        <i class="fa-regular fa-message"></i>
+
+        <img
+        src="images\dark.png"
+        alt="profile">
+
+    </div>
+
+</nav>
+
+<!-- Main Container -->
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <ul>
+
+            <li class="active">
+
+                <i class="fa-solid fa-house"></i>
+
+                Home
+
+            </li>
+
+            <li onclick="window.location.href='profile.html'">
+
+                <i class="fa-solid fa-user"></i>
+
+                Profile
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-heart"></i>
+
+                Saved
+
+            </li>
+            <li onclick="window.location.href='users.html'">
+                <i class="fa-solid fa-user-group"></i>
+                People
+            </li>
+
+            <li id="logout">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                Logout
+
+            </li>
+        
+        </ul>
+
+    </aside>
+
+    <!-- Feed -->
+
+    <main class="feed">
+
+        <div class="create-post">
+
+            <textarea
+            id="caption"
+            placeholder="What's on your mind?"></textarea>
+
+            <button id="postBtn">
+
+                Share Post
+
+            </button>
+
+        </div>
+
+        <div id="posts">
+
+        </div>
+
+    </main>
+
+    <!-- Right Sidebar -->
+
+    <aside class="right-sidebar">
+
+        <h3>
+
+            Suggested Friends
+
+        </h3>
+
+        <div class="friend">
+
+            <img src="images/shiva.png">
+
+            <span>Rahul</span>
+
+            <button>Follow</button>
+
+        </div>
+
+        <div class="friend">
+
+            <img src="images/girl.png">
+
+            <span>Priya</span>
+
+            <button>Follow</button>
+
+        </div>
+
+        <div class="friend">
+
+            <img src="images/spread happiness.jpeg">
+
+            <span>Arjun</span>
+
+            <button>Follow</button>
+
+        </div>
+
+    </aside>
+
+</div>
+
+<script src="js/home.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | ConnectSphere</title>
+
+    <link rel="stylesheet" href="css/profile.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav>
+
+        <div class="logo">
+
+            <img src="images/dark.png">
+
+            <span>ConnectSphere</span>
+
+        </div>
+
+        <div class="nav-links">
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                Home
+            </a>
+
+            <button id="logout">
+                Logout
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Cover -->
+
+    <section class="cover">
+
+    </section>
+
+
+    <!-- Profile Card -->
+
+    <section class="profile-card">
+
+        <img src="images/dark.png" id="profilePic">
+
+        <h1 id="name">Loading...</h1>
+
+        <p id="bio">
+            MERN Stack Developer 🚀
+        </p>
+
+        <div class="stats">
+
+            <div>
+
+                <h2 id="postsCount">0</h2>
+
+                <span>Posts</span>
+
+            </div>
+
+            <div>
+
+                <h2 id="followers">0</h2>
+
+                <span>Followers</span>
+
+            </div>
+
+            <div>
+
+                <h2 id="following">0</h2>
+
+                <span>Following</span>
+
+            </div>
+
+        </div>
+
+        <button id="editBtn">
+
+            <i class="fa-solid fa-pen"></i>
+
+            Edit Profile
+
+        </button>
+
+    </section>
+
+
+    <!-- About -->
+
+    <section class="about">
+
+        <h2>About Me</h2>
+
+        <p id="aboutText">
+
+            Passionate Full Stack Developer building amazing web applications using MERN Stack.
+
+        </p>
+
+    </section>
+
+
+    <!-- My Posts -->
+
+    <section class="my-posts">
+
+        <h2>My Posts</h2>
+
+        <div id="posts">
+
+        </div>
+
+    </section>
+
+    <script src="js/profile.js"></script>
+
+</body>
+
+</html>
